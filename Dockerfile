@@ -5,7 +5,7 @@ WORKDIR /app
 COPY . .
 RUN bun install
 
-CMD ["bun", "run", "src/index.ts"]
+CMD ["bun", "run", "dev"]
 
 # Production stage
 FROM oven/bun:latest AS prod

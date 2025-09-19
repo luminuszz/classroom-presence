@@ -2,7 +2,6 @@
   "name": "classroom-presence",
   "version": "1.0.50",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "bun run --watch src/index.ts",
     "build": "bun build --compile --minify-whitespace --minify-sintax --target bun --outfile server  src/index.ts"
   },
@@ -10,11 +9,14 @@
     "@elysiajs/openapi": "^1.4.3",
     "elysia": "latest",
     "ioredis": "^5.7.0",
+    "qrcode": "^1.5.4",
     "ulid": "^3.0.1",
-    "zod": "^4.1.9"
+    "zod": "^4.1.9",
+    "zod-to-json-schema": "^3.24.6"
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.4",
+    "@types/qrcode": "^1.5.5",
     "bun-types": "latest"
   },
   "module": "src/index.js"

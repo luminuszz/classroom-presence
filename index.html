@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Classroom Presence QR</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+        }
+        img {
+            margin-top: 20px;
+            border: 2px solid #333;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        a {
+            margin-top: 10px;
+            font-size: 18px;
+            text-decoration: none;
+            color: #0077ff;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Presença na Aula</h1>
+
+<div id="qr-container"></div>
+<a id="short-link" href="#" target="_blank"></a>
+
+<script>
+
+    {
+
+
+    }
+
+    // JSON recebido
+    const data = {
+        "shortLink": "http://localhost:3000/link/01K5H72ZPFV2F8R6QZ0BY0DC04",
+        "qrCode": "data:image/png;base64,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"
+    };
+
+    // Inserir QRCode
+    const qrContainer = document.getElementById('qr-container');
+    const img = document.createElement('img');
+    img.src = data.qrCode;
+    img.alt = "QR Code de presença";
+    img.width = 250;
+    qrContainer.appendChild(img);
+
+    // Inserir link curto
+    const linkEl = document.getElementById('short-link');
+    linkEl.href = data.shortLink;
+    linkEl.textContent = "Clique aqui se não puder escanear o QR Code";
+</script>
+
+</body>
+</html>
