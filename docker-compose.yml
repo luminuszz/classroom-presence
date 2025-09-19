@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  bun-app:
+    volumes:
+      - ./src:/app/src
+      - ./bun.lockb:/app/bun.lockb
+      - ./package.json:/app/package.json
+    build:
+       context: .
+       dockerfile: Dockerfile
+       target: prod
+    ports:
+      - "3000:3000"
+    depends_on:
+      - redis
+    environment:
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
